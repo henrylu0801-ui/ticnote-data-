@@ -1,0 +1,10 @@
+# 核心依赖
+requests>=2.31.0
+python-dotenv>=1.0.0      # 从 .env 文件加载环境变量
+python-dateutil>=2.9.0    # 日期解析辅助
+
+# ── 按需启用（凭证就绪后取消注释）────────────────────────────────
+# google-ads>=23.0.0                # Google Ads API
+# google-analytics-data>=0.18.0    # GA4 Data API
+# google-auth>=2.23.0
+# google-auth-oauthlib>=1.1.0
